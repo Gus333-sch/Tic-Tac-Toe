@@ -1,14 +1,19 @@
-const mysteryNumber = Math.floor(Math.random() * 10);
+const gameBoard = document.querySelector("#gameboard")
+const infoDisplay = document.querySelector("#info")
+const startCells = [
+  "","","",
+  "","","",
+  "","",""
+]
 
-console.log("Hello World");
+infoDisplay.textContent = "Circle goes first"
 
-for (let i = 1; i <= 12; i++) {
-  console.log(i * 100);
-  console.log("Example text");
+function createBoard() {
+  startCells.forEach((cell, index) => {
+    const cellElement = document.createElement("div")
+    cellElement.classList.add("square")
+    gameBoard.append(cellElement)
+  })
+
 }
-
-if (mysteryNumber === 5) {
-  console.log("Woo!");
-} else {
-  console.log("You lose");
-}
+createBoard()
