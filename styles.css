@@ -47,9 +47,11 @@ body {
   content:"";
   position: absolute;
   background-color:red;
-  
+}
 
-
-  
+.cross:before {
+  left: 50%;
+  width: 30%;
+  height: 100%;
 }
   
