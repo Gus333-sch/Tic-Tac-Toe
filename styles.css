@@ -54,4 +54,10 @@ body {
   width: 30%;
   height: 100%;
 }
+
+.cross:after {
+  top:50%;
+  height: 30%;
+  width: 100%;
+}
   
