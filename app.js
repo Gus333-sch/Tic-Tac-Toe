@@ -5,7 +5,7 @@ const startCells = [
   "","","",
   "","",""
 ]
-
+let go = "circle"
 infoDisplay.textContent = "Circle goes first"
 
 function createBoard() {
@@ -20,7 +20,13 @@ function createBoard() {
 }
 createBoard()
 
-function addGo() {
-  console.log("clicked")
-  
+function addGo(e) {
+  console.log("clicked", e)
+  const goDisplay = document.createElement("div")
+  goDisplay.classList.add(go)
+  e.target.append(goDisplay)
+  go = go === "circle" ? "cross" : "circle"
+  console.log(go)
 } 
+
+
